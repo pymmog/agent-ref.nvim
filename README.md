@@ -53,7 +53,3 @@ require("agent-ref").setup({
 1. Enter **visual mode** (`v` / `V`) and select one or more lines.
 2. Press `<leader>yr`.
 3. A reference like `lua/agent-ref/init.lua:5-18` is copied to your system clipboard.
-
-## License
-
-MIT
