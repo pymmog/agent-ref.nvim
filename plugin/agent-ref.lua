@@ -1,0 +1,2 @@
+-- This file is intentionally left minimal.
+-- Use require("agent-ref").setup() to initialise.
